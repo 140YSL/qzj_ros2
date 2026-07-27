@@ -1,0 +1,19 @@
+[0.776s] Invoking command in '/home/ysl/Desktop/qzjros2/src/camera_driver': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ysl/Desktop/qzjros2/build/camera_driver/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ysl/Desktop/qzjros2/install/camera_driver/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/camera_driver build --build-base /home/ysl/Desktop/qzjros2/build/camera_driver/build install --record /home/ysl/Desktop/qzjros2/build/camera_driver/install.log --single-version-externally-managed install_data
+[0.935s] running egg_info
+[0.946s] writing ../../build/camera_driver/camera_driver.egg-info/PKG-INFO
+[0.946s] writing dependency_links to ../../build/camera_driver/camera_driver.egg-info/dependency_links.txt
+[0.946s] writing requirements to ../../build/camera_driver/camera_driver.egg-info/requires.txt
+[0.946s] writing top-level names to ../../build/camera_driver/camera_driver.egg-info/top_level.txt
+[0.969s] reading manifest file '../../build/camera_driver/camera_driver.egg-info/SOURCES.txt'
+[0.970s] writing manifest file '../../build/camera_driver/camera_driver.egg-info/SOURCES.txt'
+[0.970s] running build
+[0.970s] running build_py
+[0.970s] running install
+[0.974s] running install_lib
+[0.986s] running install_data
+[0.986s] running install_egg_info
+[0.999s] removing '/home/ysl/Desktop/qzjros2/install/camera_driver/lib/python3.12/site-packages/camera_driver-0.0.0-py3.12.egg-info' (and everything under it)
+[0.999s] Copying ../../build/camera_driver/camera_driver.egg-info to /home/ysl/Desktop/qzjros2/install/camera_driver/lib/python3.12/site-packages/camera_driver-0.0.0-py3.12.egg-info
+[0.999s] running install_scripts
+[1.076s] writing list of installed files to '/home/ysl/Desktop/qzjros2/build/camera_driver/install.log'
+[1.096s] Invoked command in '/home/ysl/Desktop/qzjros2/src/camera_driver' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ysl/Desktop/qzjros2/build/camera_driver/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ysl/Desktop/qzjros2/install/camera_driver/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/camera_driver build --build-base /home/ysl/Desktop/qzjros2/build/camera_driver/build install --record /home/ysl/Desktop/qzjros2/build/camera_driver/install.log --single-version-externally-managed install_data

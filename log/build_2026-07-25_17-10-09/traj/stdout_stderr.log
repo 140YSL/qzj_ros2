@@ -1,0 +1,20 @@
+running egg_info
+writing ../../build/traj/traj.egg-info/PKG-INFO
+writing dependency_links to ../../build/traj/traj.egg-info/dependency_links.txt
+writing entry points to ../../build/traj/traj.egg-info/entry_points.txt
+writing requirements to ../../build/traj/traj.egg-info/requires.txt
+writing top-level names to ../../build/traj/traj.egg-info/top_level.txt
+reading manifest file '../../build/traj/traj.egg-info/SOURCES.txt'
+writing manifest file '../../build/traj/traj.egg-info/SOURCES.txt'
+running build
+running build_py
+running install
+running install_lib
+running install_data
+running install_egg_info
+removing '/home/ysl/Desktop/qzjros2/install/traj/lib/python3.12/site-packages/traj-0.0.0-py3.12.egg-info' (and everything under it)
+Copying ../../build/traj/traj.egg-info to /home/ysl/Desktop/qzjros2/install/traj/lib/python3.12/site-packages/traj-0.0.0-py3.12.egg-info
+running install_scripts
+Installing auto_traj script to /home/ysl/Desktop/qzjros2/install/traj/lib/traj
+Installing fixed_traj script to /home/ysl/Desktop/qzjros2/install/traj/lib/traj
+writing list of installed files to '/home/ysl/Desktop/qzjros2/build/traj/install.log'

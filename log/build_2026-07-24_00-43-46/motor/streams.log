@@ -1,0 +1,48 @@
+[0.722s] Invoking command in '/home/ysl/Desktop/qzjros2/src/motor': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ysl/Desktop/qzjros2/build/motor/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ysl/Desktop/qzjros2/install/motor/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/motor build --build-base /home/ysl/Desktop/qzjros2/build/motor/build install --record /home/ysl/Desktop/qzjros2/build/motor/install.log --single-version-externally-managed install_data
+[0.878s] running egg_info
+[0.878s] creating ../../build/motor/motor.egg-info
+[0.889s] writing ../../build/motor/motor.egg-info/PKG-INFO
+[0.889s] writing dependency_links to ../../build/motor/motor.egg-info/dependency_links.txt
+[0.889s] writing entry points to ../../build/motor/motor.egg-info/entry_points.txt
+[0.889s] writing requirements to ../../build/motor/motor.egg-info/requires.txt
+[0.890s] writing top-level names to ../../build/motor/motor.egg-info/top_level.txt
+[0.890s] writing manifest file '../../build/motor/motor.egg-info/SOURCES.txt'
+[0.913s] reading manifest file '../../build/motor/motor.egg-info/SOURCES.txt'
+[0.913s] writing manifest file '../../build/motor/motor.egg-info/SOURCES.txt'
+[0.913s] running build
+[0.913s] running build_py
+[0.913s] creating /home/ysl/Desktop/qzjros2/build/motor/build
+[0.913s] creating /home/ysl/Desktop/qzjros2/build/motor/build/lib
+[0.914s] creating /home/ysl/Desktop/qzjros2/build/motor/build/lib/motor
+[0.914s] copying motor/traj_protocol.py -> /home/ysl/Desktop/qzjros2/build/motor/build/lib/motor
+[0.914s] copying motor/servo_controller.py -> /home/ysl/Desktop/qzjros2/build/motor/build/lib/motor
+[0.914s] copying motor/fake_servo_controller.py -> /home/ysl/Desktop/qzjros2/build/motor/build/lib/motor
+[0.914s] copying motor/fake_robot_controller.py -> /home/ysl/Desktop/qzjros2/build/motor/build/lib/motor
+[0.914s] copying motor/__init__.py -> /home/ysl/Desktop/qzjros2/build/motor/build/lib/motor
+[0.914s] running install
+[0.918s] running install_lib
+[0.930s] creating /home/ysl/Desktop/qzjros2/install/motor/lib/python3.12/site-packages/motor
+[0.930s] copying /home/ysl/Desktop/qzjros2/build/motor/build/lib/motor/traj_protocol.py -> /home/ysl/Desktop/qzjros2/install/motor/lib/python3.12/site-packages/motor
+[0.930s] copying /home/ysl/Desktop/qzjros2/build/motor/build/lib/motor/servo_controller.py -> /home/ysl/Desktop/qzjros2/install/motor/lib/python3.12/site-packages/motor
+[0.930s] copying /home/ysl/Desktop/qzjros2/build/motor/build/lib/motor/fake_servo_controller.py -> /home/ysl/Desktop/qzjros2/install/motor/lib/python3.12/site-packages/motor
+[0.930s] copying /home/ysl/Desktop/qzjros2/build/motor/build/lib/motor/fake_robot_controller.py -> /home/ysl/Desktop/qzjros2/install/motor/lib/python3.12/site-packages/motor
+[0.930s] copying /home/ysl/Desktop/qzjros2/build/motor/build/lib/motor/__init__.py -> /home/ysl/Desktop/qzjros2/install/motor/lib/python3.12/site-packages/motor
+[0.931s] byte-compiling /home/ysl/Desktop/qzjros2/install/motor/lib/python3.12/site-packages/motor/traj_protocol.py to traj_protocol.cpython-312.pyc
+[0.931s] byte-compiling /home/ysl/Desktop/qzjros2/install/motor/lib/python3.12/site-packages/motor/servo_controller.py to servo_controller.cpython-312.pyc
+[0.932s] byte-compiling /home/ysl/Desktop/qzjros2/install/motor/lib/python3.12/site-packages/motor/fake_servo_controller.py to fake_servo_controller.cpython-312.pyc
+[0.932s] byte-compiling /home/ysl/Desktop/qzjros2/install/motor/lib/python3.12/site-packages/motor/fake_robot_controller.py to fake_robot_controller.cpython-312.pyc
+[0.934s] byte-compiling /home/ysl/Desktop/qzjros2/install/motor/lib/python3.12/site-packages/motor/__init__.py to __init__.cpython-312.pyc
+[0.934s] running install_data
+[0.935s] creating /home/ysl/Desktop/qzjros2/install/motor/share/ament_index
+[0.935s] creating /home/ysl/Desktop/qzjros2/install/motor/share/ament_index/resource_index
+[0.935s] creating /home/ysl/Desktop/qzjros2/install/motor/share/ament_index/resource_index/packages
+[0.935s] copying resource/motor -> /home/ysl/Desktop/qzjros2/install/motor/share/ament_index/resource_index/packages
+[0.935s] copying package.xml -> /home/ysl/Desktop/qzjros2/install/motor/share/motor
+[0.935s] running install_egg_info
+[0.947s] Copying ../../build/motor/motor.egg-info to /home/ysl/Desktop/qzjros2/install/motor/lib/python3.12/site-packages/motor-0.0.0-py3.12.egg-info
+[0.947s] running install_scripts
+[1.023s] Installing fake_robot_controller script to /home/ysl/Desktop/qzjros2/install/motor/lib/motor
+[1.023s] Installing fake_servo_controller script to /home/ysl/Desktop/qzjros2/install/motor/lib/motor
+[1.023s] Installing servo_controller script to /home/ysl/Desktop/qzjros2/install/motor/lib/motor
+[1.023s] writing list of installed files to '/home/ysl/Desktop/qzjros2/build/motor/install.log'
+[1.044s] Invoked command in '/home/ysl/Desktop/qzjros2/src/motor' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ysl/Desktop/qzjros2/build/motor/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ysl/Desktop/qzjros2/install/motor/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/motor build --build-base /home/ysl/Desktop/qzjros2/build/motor/build install --record /home/ysl/Desktop/qzjros2/build/motor/install.log --single-version-externally-managed install_data

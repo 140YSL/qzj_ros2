@@ -1,0 +1,5 @@
+  File "/home/ysl/Desktop/qzjros2/install/traj/lib/python3.12/site-packages/traj/servo_traj_planner.py", line 520
+    1. **舵机 list 的构建（`_build_servo_timeline`）**
+                    ^
+SyntaxError: invalid character '（' (U+FF08)
+

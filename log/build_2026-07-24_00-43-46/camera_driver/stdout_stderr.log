@@ -1,0 +1,51 @@
+running egg_info
+creating ../../build/camera_driver/camera_driver.egg-info
+writing ../../build/camera_driver/camera_driver.egg-info/PKG-INFO
+writing dependency_links to ../../build/camera_driver/camera_driver.egg-info/dependency_links.txt
+writing requirements to ../../build/camera_driver/camera_driver.egg-info/requires.txt
+writing top-level names to ../../build/camera_driver/camera_driver.egg-info/top_level.txt
+writing manifest file '../../build/camera_driver/camera_driver.egg-info/SOURCES.txt'
+reading manifest file '../../build/camera_driver/camera_driver.egg-info/SOURCES.txt'
+writing manifest file '../../build/camera_driver/camera_driver.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/ysl/Desktop/qzjros2/build/camera_driver/build
+creating /home/ysl/Desktop/qzjros2/build/camera_driver/build/lib
+creating /home/ysl/Desktop/qzjros2/build/camera_driver/build/lib/camera_driver
+copying camera_driver/easyocr_test.py -> /home/ysl/Desktop/qzjros2/build/camera_driver/build/lib/camera_driver
+copying camera_driver/digit_recon_mix.py -> /home/ysl/Desktop/qzjros2/build/camera_driver/build/lib/camera_driver
+copying camera_driver/roi_editor.py -> /home/ysl/Desktop/qzjros2/build/camera_driver/build/lib/camera_driver
+copying camera_driver/digit_recon_easyocr.py -> /home/ysl/Desktop/qzjros2/build/camera_driver/build/lib/camera_driver
+copying camera_driver/digit_recon_graph.py -> /home/ysl/Desktop/qzjros2/build/camera_driver/build/lib/camera_driver
+copying camera_driver/paddle_test.py -> /home/ysl/Desktop/qzjros2/build/camera_driver/build/lib/camera_driver
+copying camera_driver/digit_recon_paddle.py -> /home/ysl/Desktop/qzjros2/build/camera_driver/build/lib/camera_driver
+copying camera_driver/__init__.py -> /home/ysl/Desktop/qzjros2/build/camera_driver/build/lib/camera_driver
+running install
+running install_lib
+creating /home/ysl/Desktop/qzjros2/install/camera_driver/lib/python3.12/site-packages/camera_driver
+copying /home/ysl/Desktop/qzjros2/build/camera_driver/build/lib/camera_driver/easyocr_test.py -> /home/ysl/Desktop/qzjros2/install/camera_driver/lib/python3.12/site-packages/camera_driver
+copying /home/ysl/Desktop/qzjros2/build/camera_driver/build/lib/camera_driver/digit_recon_mix.py -> /home/ysl/Desktop/qzjros2/install/camera_driver/lib/python3.12/site-packages/camera_driver
+copying /home/ysl/Desktop/qzjros2/build/camera_driver/build/lib/camera_driver/roi_editor.py -> /home/ysl/Desktop/qzjros2/install/camera_driver/lib/python3.12/site-packages/camera_driver
+copying /home/ysl/Desktop/qzjros2/build/camera_driver/build/lib/camera_driver/digit_recon_easyocr.py -> /home/ysl/Desktop/qzjros2/install/camera_driver/lib/python3.12/site-packages/camera_driver
+copying /home/ysl/Desktop/qzjros2/build/camera_driver/build/lib/camera_driver/digit_recon_graph.py -> /home/ysl/Desktop/qzjros2/install/camera_driver/lib/python3.12/site-packages/camera_driver
+copying /home/ysl/Desktop/qzjros2/build/camera_driver/build/lib/camera_driver/paddle_test.py -> /home/ysl/Desktop/qzjros2/install/camera_driver/lib/python3.12/site-packages/camera_driver
+copying /home/ysl/Desktop/qzjros2/build/camera_driver/build/lib/camera_driver/digit_recon_paddle.py -> /home/ysl/Desktop/qzjros2/install/camera_driver/lib/python3.12/site-packages/camera_driver
+copying /home/ysl/Desktop/qzjros2/build/camera_driver/build/lib/camera_driver/__init__.py -> /home/ysl/Desktop/qzjros2/install/camera_driver/lib/python3.12/site-packages/camera_driver
+byte-compiling /home/ysl/Desktop/qzjros2/install/camera_driver/lib/python3.12/site-packages/camera_driver/easyocr_test.py to easyocr_test.cpython-312.pyc
+byte-compiling /home/ysl/Desktop/qzjros2/install/camera_driver/lib/python3.12/site-packages/camera_driver/digit_recon_mix.py to digit_recon_mix.cpython-312.pyc
+byte-compiling /home/ysl/Desktop/qzjros2/install/camera_driver/lib/python3.12/site-packages/camera_driver/roi_editor.py to roi_editor.cpython-312.pyc
+byte-compiling /home/ysl/Desktop/qzjros2/install/camera_driver/lib/python3.12/site-packages/camera_driver/digit_recon_easyocr.py to digit_recon_easyocr.cpython-312.pyc
+byte-compiling /home/ysl/Desktop/qzjros2/install/camera_driver/lib/python3.12/site-packages/camera_driver/digit_recon_graph.py to digit_recon_graph.cpython-312.pyc
+byte-compiling /home/ysl/Desktop/qzjros2/install/camera_driver/lib/python3.12/site-packages/camera_driver/paddle_test.py to paddle_test.cpython-312.pyc
+byte-compiling /home/ysl/Desktop/qzjros2/install/camera_driver/lib/python3.12/site-packages/camera_driver/digit_recon_paddle.py to digit_recon_paddle.cpython-312.pyc
+byte-compiling /home/ysl/Desktop/qzjros2/install/camera_driver/lib/python3.12/site-packages/camera_driver/__init__.py to __init__.cpython-312.pyc
+running install_data
+creating /home/ysl/Desktop/qzjros2/install/camera_driver/share/ament_index
+creating /home/ysl/Desktop/qzjros2/install/camera_driver/share/ament_index/resource_index
+creating /home/ysl/Desktop/qzjros2/install/camera_driver/share/ament_index/resource_index/packages
+copying resource/camera_driver -> /home/ysl/Desktop/qzjros2/install/camera_driver/share/ament_index/resource_index/packages
+copying package.xml -> /home/ysl/Desktop/qzjros2/install/camera_driver/share/camera_driver
+running install_egg_info
+Copying ../../build/camera_driver/camera_driver.egg-info to /home/ysl/Desktop/qzjros2/install/camera_driver/lib/python3.12/site-packages/camera_driver-0.0.0-py3.12.egg-info
+running install_scripts
+writing list of installed files to '/home/ysl/Desktop/qzjros2/build/camera_driver/install.log'

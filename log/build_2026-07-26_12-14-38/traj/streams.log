@@ -1,0 +1,26 @@
+[0.742s] Invoking command in '/home/ysl/Desktop/qzjros2/src/traj': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ysl/Desktop/qzjros2/build/traj/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ysl/Desktop/qzjros2/install/traj/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/traj build --build-base /home/ysl/Desktop/qzjros2/build/traj/build install --record /home/ysl/Desktop/qzjros2/build/traj/install.log --single-version-externally-managed install_data
+[0.903s] running egg_info
+[0.914s] writing ../../build/traj/traj.egg-info/PKG-INFO
+[0.914s] writing dependency_links to ../../build/traj/traj.egg-info/dependency_links.txt
+[0.914s] writing entry points to ../../build/traj/traj.egg-info/entry_points.txt
+[0.914s] writing requirements to ../../build/traj/traj.egg-info/requires.txt
+[0.914s] writing top-level names to ../../build/traj/traj.egg-info/top_level.txt
+[0.937s] reading manifest file '../../build/traj/traj.egg-info/SOURCES.txt'
+[0.938s] writing manifest file '../../build/traj/traj.egg-info/SOURCES.txt'
+[0.938s] running build
+[0.938s] running build_py
+[0.938s] copying traj/smooth_traj.py -> /home/ysl/Desktop/qzjros2/build/traj/build/lib/traj
+[0.938s] running install
+[0.942s] running install_lib
+[0.954s] copying /home/ysl/Desktop/qzjros2/build/traj/build/lib/traj/smooth_traj.py -> /home/ysl/Desktop/qzjros2/install/traj/lib/python3.12/site-packages/traj
+[0.954s] byte-compiling /home/ysl/Desktop/qzjros2/install/traj/lib/python3.12/site-packages/traj/smooth_traj.py to smooth_traj.cpython-312.pyc
+[0.955s] running install_data
+[0.955s] running install_egg_info
+[0.968s] removing '/home/ysl/Desktop/qzjros2/install/traj/lib/python3.12/site-packages/traj-0.0.0-py3.12.egg-info' (and everything under it)
+[0.968s] Copying ../../build/traj/traj.egg-info to /home/ysl/Desktop/qzjros2/install/traj/lib/python3.12/site-packages/traj-0.0.0-py3.12.egg-info
+[0.968s] running install_scripts
+[1.046s] Installing auto_traj script to /home/ysl/Desktop/qzjros2/install/traj/lib/traj
+[1.046s] Installing fixed_traj script to /home/ysl/Desktop/qzjros2/install/traj/lib/traj
+[1.046s] Installing smooth_traj script to /home/ysl/Desktop/qzjros2/install/traj/lib/traj
+[1.046s] writing list of installed files to '/home/ysl/Desktop/qzjros2/build/traj/install.log'
+[1.072s] Invoked command in '/home/ysl/Desktop/qzjros2/src/traj' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ysl/Desktop/qzjros2/build/traj/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ysl/Desktop/qzjros2/install/traj/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/traj build --build-base /home/ysl/Desktop/qzjros2/build/traj/build install --record /home/ysl/Desktop/qzjros2/build/traj/install.log --single-version-externally-managed install_data

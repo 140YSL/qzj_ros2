@@ -1,0 +1,37 @@
+[0.715s] Invoking command in '/home/ysl/Desktop/qzjros2/src/traj': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ysl/Desktop/qzjros2/build/traj/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ysl/Desktop/qzjros2/install/traj/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/traj build --build-base /home/ysl/Desktop/qzjros2/build/traj/build install --record /home/ysl/Desktop/qzjros2/build/traj/install.log --single-version-externally-managed install_data
+[0.870s] running egg_info
+[0.870s] creating ../../build/traj/traj.egg-info
+[0.881s] writing ../../build/traj/traj.egg-info/PKG-INFO
+[0.881s] writing dependency_links to ../../build/traj/traj.egg-info/dependency_links.txt
+[0.881s] writing entry points to ../../build/traj/traj.egg-info/entry_points.txt
+[0.881s] writing requirements to ../../build/traj/traj.egg-info/requires.txt
+[0.881s] writing top-level names to ../../build/traj/traj.egg-info/top_level.txt
+[0.882s] writing manifest file '../../build/traj/traj.egg-info/SOURCES.txt'
+[0.905s] reading manifest file '../../build/traj/traj.egg-info/SOURCES.txt'
+[0.905s] writing manifest file '../../build/traj/traj.egg-info/SOURCES.txt'
+[0.905s] running build
+[0.905s] running build_py
+[0.905s] creating /home/ysl/Desktop/qzjros2/build/traj/build
+[0.905s] creating /home/ysl/Desktop/qzjros2/build/traj/build/lib
+[0.905s] creating /home/ysl/Desktop/qzjros2/build/traj/build/lib/traj
+[0.905s] copying traj/fixed_traj.py -> /home/ysl/Desktop/qzjros2/build/traj/build/lib/traj
+[0.905s] copying traj/__init__.py -> /home/ysl/Desktop/qzjros2/build/traj/build/lib/traj
+[0.906s] running install
+[0.909s] running install_lib
+[0.921s] creating /home/ysl/Desktop/qzjros2/install/traj/lib/python3.12/site-packages/traj
+[0.921s] copying /home/ysl/Desktop/qzjros2/build/traj/build/lib/traj/fixed_traj.py -> /home/ysl/Desktop/qzjros2/install/traj/lib/python3.12/site-packages/traj
+[0.922s] copying /home/ysl/Desktop/qzjros2/build/traj/build/lib/traj/__init__.py -> /home/ysl/Desktop/qzjros2/install/traj/lib/python3.12/site-packages/traj
+[0.922s] byte-compiling /home/ysl/Desktop/qzjros2/install/traj/lib/python3.12/site-packages/traj/fixed_traj.py to fixed_traj.cpython-312.pyc
+[0.923s] byte-compiling /home/ysl/Desktop/qzjros2/install/traj/lib/python3.12/site-packages/traj/__init__.py to __init__.cpython-312.pyc
+[0.924s] running install_data
+[0.924s] creating /home/ysl/Desktop/qzjros2/install/traj/share/ament_index
+[0.924s] creating /home/ysl/Desktop/qzjros2/install/traj/share/ament_index/resource_index
+[0.924s] creating /home/ysl/Desktop/qzjros2/install/traj/share/ament_index/resource_index/packages
+[0.924s] copying resource/traj -> /home/ysl/Desktop/qzjros2/install/traj/share/ament_index/resource_index/packages
+[0.924s] copying package.xml -> /home/ysl/Desktop/qzjros2/install/traj/share/traj
+[0.924s] running install_egg_info
+[0.936s] Copying ../../build/traj/traj.egg-info to /home/ysl/Desktop/qzjros2/install/traj/lib/python3.12/site-packages/traj-0.0.0-py3.12.egg-info
+[0.937s] running install_scripts
+[1.012s] Installing fixed_traj script to /home/ysl/Desktop/qzjros2/install/traj/lib/traj
+[1.012s] writing list of installed files to '/home/ysl/Desktop/qzjros2/build/traj/install.log'
+[1.033s] Invoked command in '/home/ysl/Desktop/qzjros2/src/traj' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ysl/Desktop/qzjros2/build/traj/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ysl/Desktop/qzjros2/install/traj/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/traj build --build-base /home/ysl/Desktop/qzjros2/build/traj/build install --record /home/ysl/Desktop/qzjros2/build/traj/install.log --single-version-externally-managed install_data

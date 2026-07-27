@@ -1,0 +1,3 @@
+[console_scripts]
+fake_hardware = motor.fake_hardware:main
+traj_controller = motor.traj_controller:main

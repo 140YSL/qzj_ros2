@@ -1,0 +1,35 @@
+running egg_info
+creating ../../build/traj/traj.egg-info
+writing ../../build/traj/traj.egg-info/PKG-INFO
+writing dependency_links to ../../build/traj/traj.egg-info/dependency_links.txt
+writing entry points to ../../build/traj/traj.egg-info/entry_points.txt
+writing requirements to ../../build/traj/traj.egg-info/requires.txt
+writing top-level names to ../../build/traj/traj.egg-info/top_level.txt
+writing manifest file '../../build/traj/traj.egg-info/SOURCES.txt'
+reading manifest file '../../build/traj/traj.egg-info/SOURCES.txt'
+writing manifest file '../../build/traj/traj.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/ysl/Desktop/qzjros2/build/traj/build
+creating /home/ysl/Desktop/qzjros2/build/traj/build/lib
+creating /home/ysl/Desktop/qzjros2/build/traj/build/lib/traj
+copying traj/fixed_traj.py -> /home/ysl/Desktop/qzjros2/build/traj/build/lib/traj
+copying traj/__init__.py -> /home/ysl/Desktop/qzjros2/build/traj/build/lib/traj
+running install
+running install_lib
+creating /home/ysl/Desktop/qzjros2/install/traj/lib/python3.12/site-packages/traj
+copying /home/ysl/Desktop/qzjros2/build/traj/build/lib/traj/fixed_traj.py -> /home/ysl/Desktop/qzjros2/install/traj/lib/python3.12/site-packages/traj
+copying /home/ysl/Desktop/qzjros2/build/traj/build/lib/traj/__init__.py -> /home/ysl/Desktop/qzjros2/install/traj/lib/python3.12/site-packages/traj
+byte-compiling /home/ysl/Desktop/qzjros2/install/traj/lib/python3.12/site-packages/traj/fixed_traj.py to fixed_traj.cpython-312.pyc
+byte-compiling /home/ysl/Desktop/qzjros2/install/traj/lib/python3.12/site-packages/traj/__init__.py to __init__.cpython-312.pyc
+running install_data
+creating /home/ysl/Desktop/qzjros2/install/traj/share/ament_index
+creating /home/ysl/Desktop/qzjros2/install/traj/share/ament_index/resource_index
+creating /home/ysl/Desktop/qzjros2/install/traj/share/ament_index/resource_index/packages
+copying resource/traj -> /home/ysl/Desktop/qzjros2/install/traj/share/ament_index/resource_index/packages
+copying package.xml -> /home/ysl/Desktop/qzjros2/install/traj/share/traj
+running install_egg_info
+Copying ../../build/traj/traj.egg-info to /home/ysl/Desktop/qzjros2/install/traj/lib/python3.12/site-packages/traj-0.0.0-py3.12.egg-info
+running install_scripts
+Installing fixed_traj script to /home/ysl/Desktop/qzjros2/install/traj/lib/traj
+writing list of installed files to '/home/ysl/Desktop/qzjros2/build/traj/install.log'

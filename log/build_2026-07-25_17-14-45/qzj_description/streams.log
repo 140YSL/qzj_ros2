@@ -1,0 +1,41 @@
+[0.260s] Invoking command in '/home/ysl/Desktop/qzjros2/build/qzj_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ysl/Desktop/qzjros2/install/traj:/home/ysl/Desktop/qzjros2/install/motor:/home/ysl/Desktop/qzjros2/install/camera_driver:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ysl/Desktop/qzjros2/build/qzj_description -- -j20 -l20
+[0.390s] Invoked command in '/home/ysl/Desktop/qzjros2/build/qzj_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ysl/Desktop/qzjros2/install/traj:/home/ysl/Desktop/qzjros2/install/motor:/home/ysl/Desktop/qzjros2/install/camera_driver:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ysl/Desktop/qzjros2/build/qzj_description -- -j20 -l20
+[0.397s] Invoking command in '/home/ysl/Desktop/qzjros2/build/qzj_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ysl/Desktop/qzjros2/install/traj:/home/ysl/Desktop/qzjros2/install/motor:/home/ysl/Desktop/qzjros2/install/camera_driver:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ysl/Desktop/qzjros2/build/qzj_description
+[0.402s] -- Install configuration: ""
+[0.403s] -- Up-to-date: /home/ysl/Desktop/qzjros2/install/qzj_description/share/qzj_description//urdf
+[0.403s] -- Up-to-date: /home/ysl/Desktop/qzjros2/install/qzj_description/share/qzj_description//urdf/qzj_description.urdf
+[0.403s] -- Up-to-date: /home/ysl/Desktop/qzjros2/install/qzj_description/share/qzj_description//urdf/qzj_description.csv
+[0.403s] -- Up-to-date: /home/ysl/Desktop/qzjros2/install/qzj_description/share/qzj_description//meshes
+[0.403s] -- Up-to-date: /home/ysl/Desktop/qzjros2/install/qzj_description/share/qzj_description//meshes/release1.STL
+[0.403s] -- Up-to-date: /home/ysl/Desktop/qzjros2/install/qzj_description/share/qzj_description//meshes/x.STL
+[0.403s] -- Up-to-date: /home/ysl/Desktop/qzjros2/install/qzj_description/share/qzj_description//meshes/gripper1.STL
+[0.403s] -- Up-to-date: /home/ysl/Desktop/qzjros2/install/qzj_description/share/qzj_description//meshes/release2.STL
+[0.403s] -- Up-to-date: /home/ysl/Desktop/qzjros2/install/qzj_description/share/qzj_description//meshes/guide.STL
+[0.403s] -- Up-to-date: /home/ysl/Desktop/qzjros2/install/qzj_description/share/qzj_description//meshes/gripper2.STL
+[0.403s] -- Up-to-date: /home/ysl/Desktop/qzjros2/install/qzj_description/share/qzj_description//meshes/classify.STL
+[0.403s] -- Up-to-date: /home/ysl/Desktop/qzjros2/install/qzj_description/share/qzj_description//meshes/z.STL
+[0.403s] -- Up-to-date: /home/ysl/Desktop/qzjros2/install/qzj_description/share/qzj_description//meshes/y.STL
+[0.404s] -- Up-to-date: /home/ysl/Desktop/qzjros2/install/qzj_description/share/qzj_description//meshes/base_link.STL
+[0.404s] -- Up-to-date: /home/ysl/Desktop/qzjros2/install/qzj_description/share/qzj_description//launch
+[0.404s] -- Up-to-date: /home/ysl/Desktop/qzjros2/install/qzj_description/share/qzj_description//launch/display_fake_hardware.launch.py
+[0.404s] -- Up-to-date: /home/ysl/Desktop/qzjros2/install/qzj_description/share/qzj_description//launch/display.launch.py
+[0.405s] -- Up-to-date: /home/ysl/Desktop/qzjros2/install/qzj_description/share/qzj_description//launch/gazebo.launch
+[0.405s] -- Up-to-date: /home/ysl/Desktop/qzjros2/install/qzj_description/share/qzj_description//config
+[0.405s] -- Up-to-date: /home/ysl/Desktop/qzjros2/install/qzj_description/share/qzj_description//config/joint_names_qzj_descritpion.yaml
+[0.405s] -- Up-to-date: /home/ysl/Desktop/qzjros2/install/qzj_description/share/qzj_description/launch/display.launch.py
+[0.405s] -- Up-to-date: /home/ysl/Desktop/qzjros2/install/qzj_description/share/ament_index/resource_index/package_run_dependencies/qzj_description
+[0.405s] -- Up-to-date: /home/ysl/Desktop/qzjros2/install/qzj_description/share/ament_index/resource_index/parent_prefix_path/qzj_description
+[0.405s] -- Up-to-date: /home/ysl/Desktop/qzjros2/install/qzj_description/share/qzj_description/environment/ament_prefix_path.sh
+[0.405s] -- Up-to-date: /home/ysl/Desktop/qzjros2/install/qzj_description/share/qzj_description/environment/ament_prefix_path.dsv
+[0.405s] -- Up-to-date: /home/ysl/Desktop/qzjros2/install/qzj_description/share/qzj_description/environment/path.sh
+[0.405s] -- Up-to-date: /home/ysl/Desktop/qzjros2/install/qzj_description/share/qzj_description/environment/path.dsv
+[0.405s] -- Up-to-date: /home/ysl/Desktop/qzjros2/install/qzj_description/share/qzj_description/local_setup.bash
+[0.406s] -- Up-to-date: /home/ysl/Desktop/qzjros2/install/qzj_description/share/qzj_description/local_setup.sh
+[0.406s] -- Up-to-date: /home/ysl/Desktop/qzjros2/install/qzj_description/share/qzj_description/local_setup.zsh
+[0.406s] -- Up-to-date: /home/ysl/Desktop/qzjros2/install/qzj_description/share/qzj_description/local_setup.dsv
+[0.406s] -- Installing: /home/ysl/Desktop/qzjros2/install/qzj_description/share/qzj_description/package.dsv
+[0.406s] -- Up-to-date: /home/ysl/Desktop/qzjros2/install/qzj_description/share/ament_index/resource_index/packages/qzj_description
+[0.406s] -- Up-to-date: /home/ysl/Desktop/qzjros2/install/qzj_description/share/qzj_description/cmake/qzj_descriptionConfig.cmake
+[0.406s] -- Up-to-date: /home/ysl/Desktop/qzjros2/install/qzj_description/share/qzj_description/cmake/qzj_descriptionConfig-version.cmake
+[0.406s] -- Up-to-date: /home/ysl/Desktop/qzjros2/install/qzj_description/share/qzj_description/package.xml
+[0.406s] Invoked command in '/home/ysl/Desktop/qzjros2/build/qzj_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ysl/Desktop/qzjros2/install/traj:/home/ysl/Desktop/qzjros2/install/motor:/home/ysl/Desktop/qzjros2/install/camera_driver:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ysl/Desktop/qzjros2/build/qzj_description
