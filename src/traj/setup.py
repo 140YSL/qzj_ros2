@@ -26,7 +26,8 @@ setup(
         'console_scripts': [
             'fixed_traj = traj.fixed_traj:main',
             'auto_traj = traj.auto_traj:main',
-            'smooth_traj = traj.smooth_traj:main'
+            'smooth_traj = traj.smooth_traj:main',
+            'fixed_traj_smooth_no_servo = traj.fixed_traj_smooth_no_servo:main',
         ],
     },
 )
