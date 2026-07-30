@@ -1,4 +1,0 @@
-[console_scripts]
-auto_traj = traj.auto_traj:main
-fixed_traj = traj.fixed_traj:main
-smooth_traj = traj.smooth_traj:main

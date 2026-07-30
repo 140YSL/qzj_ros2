@@ -1,4 +1,0 @@
-[console_scripts]
-bean_recognizer_node = camera_driver.bean_recognizer_node:main
-bean_recognizer_node_fast = camera_driver.bean_recognizer_node_fast:main
-digit_recognizer_node = camera_driver.digit_recognizer_node:main
