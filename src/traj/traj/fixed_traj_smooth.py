@@ -41,9 +41,12 @@ class FixedTrajSmoothPublisher(TrajectoryPublisher):
         ]
     )
 
-    LEFT_SLOT = 0
+    # Physical side names use the operator's view: standing at the origin and
+    # looking along +X. In this view +Y is left and -Y is right.
+    RIGHT_SLOT = 0
     MIDDLE_SLOTS = (1, 2, 3)
-    RIGHT_SLOT = 4
+    LEFT_SLOT = 4
+    EARLY_GUIDE_TO_GRIPPER_DELAY_S = 2.0
     RELEASE_MOUTH_Y_OFFSETS = {
         DeviceType.RELEASE1: -25.0,
         DeviceType.RELEASE2: 25.0,
@@ -82,9 +85,11 @@ class FixedTrajSmoothPublisher(TrajectoryPublisher):
         # position of +/-850 mm without changing release_p or joint limits.
         point[0] += cls.RELEASE_MOUTH_X_CORRECTIONS.get(tool, 0.0)
         point[1] += field0_p_robot0[1]
-        if slot == cls.LEFT_SLOT:
+        # Keep the outer-mouth correction tied to the coordinate-side slot,
+        # independently of the operator-facing LEFT/RIGHT naming above.
+        if slot == 0:
             mouth_y_offset = -25.0
-        elif slot == cls.RIGHT_SLOT:
+        elif slot == 4:
             mouth_y_offset = 25.0
         else:
             mouth_y_offset = cls.RELEASE_MOUTH_Y_OFFSETS.get(tool, 0.0)
@@ -93,8 +98,8 @@ class FixedTrajSmoothPublisher(TrajectoryPublisher):
 
     @staticmethod
     def _classify_towards(source_slot: int, target_slot: int) -> int:
-        """Classify 1 points right (toward increasing slot index)."""
-        return 1 if target_slot > source_slot else 0
+        """Return the classify state for motion toward the target slot."""
+        return 0 if target_slot > source_slot else 1
 
     def _nearest_from_bypass(self, cargos, target_slots):
         bypass_exit = self.obstacle_waypoints[-1] + safe_h
@@ -147,7 +152,9 @@ class FixedTrajSmoothPublisher(TrajectoryPublisher):
         return [replace(sample, servo_bits=state) for sample in samples]
 
     @staticmethod
-    def _stationary_transition(point, tool, state, target_state):
+    def _stationary_transition(
+        point, tool, state, target_state, minimum_duration_s=0.0
+    ):
         samples = ctrl_tool_world(
             start_world=point,
             start_tool=tool,
@@ -172,7 +179,7 @@ class FixedTrajSmoothPublisher(TrajectoryPublisher):
             elif old != 0 and new == 0:
                 dwell_times.append((1.0, 1.0, 2.0, 2.0)[index - 1])
 
-        duration = max(dwell_times, default=0.025)
+        duration = max(max(dwell_times, default=0.025), minimum_duration_s)
         count = max(1, math.ceil(duration * 40.0))
         base = samples[-1]
         target_tuple = tuple(int(v) for v in target)
@@ -243,6 +250,10 @@ class FixedTrajSmoothPublisher(TrajectoryPublisher):
             slot = target_slots[cargo]
             goal_tool = self._tool_for_release(cargo, slot, order)
             goal_point = self._target_point(slot, goal_tool)
+            self.get_logger().info(
+                f"Release step={step + 1}, cargo=r{cargo + 1}, "
+                f"slot={slot}, tool={goal_tool.value}, target={goal_point}"
+            )
             waypoints = []
             waypoint_tools = []
 
@@ -254,7 +265,7 @@ class FixedTrajSmoothPublisher(TrajectoryPublisher):
             # Case 3: close guide and send classify toward the left while the
             # mechanism leaves r3; motion starts immediately without a dwell.
             if case_name == "outer_pair" and step == 2:
-                moving_state[1] = 0
+                moving_state[1] = 1
                 moving_state[2] = 0
 
             motion = self._motion_with_state(
@@ -268,14 +279,15 @@ class FixedTrajSmoothPublisher(TrajectoryPublisher):
             )
 
             # Case 3: open guide and select the right-side channel while passing
-            # the rightmost middle slot. The trajectory remains one motion.
+            # the rightmost middle slot (-Y from the operator's +X view). The
+            # trajectory remains one motion.
             if case_name == "outer_pair" and cargo == 2:
                 event_state = moving_state.copy()
-                event_state[1] = 1
+                event_state[1] = 0
                 event_state[2] = 1
                 motion = self._set_state_after_world_point(
                     motion,
-                    self._target_point(self.MIDDLE_SLOTS[-1], goal_tool),
+                    self._target_point(self.MIDDLE_SLOTS[0], goal_tool),
                     goal_tool,
                     event_state,
                 )
@@ -305,7 +317,11 @@ class FixedTrajSmoothPublisher(TrajectoryPublisher):
                 guide_ready[2] = 1
                 trajectory.extend(
                     self._stationary_transition(
-                        current_point, current_tool, state, guide_ready
+                        current_point,
+                        current_tool,
+                        state,
+                        guide_ready,
+                        minimum_duration_s=self.EARLY_GUIDE_TO_GRIPPER_DELAY_S,
                     )
                 )
                 state = guide_ready
