@@ -1,0 +1,4 @@
+source;share/qzj_description/local_setup.bash
+source;share/qzj_description/local_setup.dsv
+source;share/qzj_description/local_setup.sh
+source;share/qzj_description/local_setup.zsh

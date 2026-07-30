@@ -1,0 +1,36 @@
+[1.131s] Invoking command in '/home/ysl/Desktop/qzj_ros2_2/qzj_ros2/src/qzj_bringup': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ysl/Desktop/qzj_ros2_2/qzj_ros2/build/qzj_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ysl/Desktop/qzj_ros2_2/qzj_ros2/install/qzj_bringup/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/qzj_bringup build --build-base /home/ysl/Desktop/qzj_ros2_2/qzj_ros2/build/qzj_bringup/build install --record /home/ysl/Desktop/qzj_ros2_2/qzj_ros2/build/qzj_bringup/install.log --single-version-externally-managed install_data
+[1.316s] running egg_info
+[1.316s] creating ../../build/qzj_bringup/qzj_bringup.egg-info
+[1.329s] writing ../../build/qzj_bringup/qzj_bringup.egg-info/PKG-INFO
+[1.329s] writing dependency_links to ../../build/qzj_bringup/qzj_bringup.egg-info/dependency_links.txt
+[1.329s] writing requirements to ../../build/qzj_bringup/qzj_bringup.egg-info/requires.txt
+[1.329s] writing top-level names to ../../build/qzj_bringup/qzj_bringup.egg-info/top_level.txt
+[1.330s] writing manifest file '../../build/qzj_bringup/qzj_bringup.egg-info/SOURCES.txt'
+[1.355s] reading manifest file '../../build/qzj_bringup/qzj_bringup.egg-info/SOURCES.txt'
+[1.356s] writing manifest file '../../build/qzj_bringup/qzj_bringup.egg-info/SOURCES.txt'
+[1.356s] running build
+[1.356s] running build_py
+[1.356s] creating /home/ysl/Desktop/qzj_ros2_2/qzj_ros2/build/qzj_bringup/build
+[1.356s] creating /home/ysl/Desktop/qzj_ros2_2/qzj_ros2/build/qzj_bringup/build/lib
+[1.356s] creating /home/ysl/Desktop/qzj_ros2_2/qzj_ros2/build/qzj_bringup/build/lib/qzj_bringup
+[1.356s] copying qzj_bringup/__init__.py -> /home/ysl/Desktop/qzj_ros2_2/qzj_ros2/build/qzj_bringup/build/lib/qzj_bringup
+[1.356s] running install
+[1.361s] running install_lib
+[1.374s] creating /home/ysl/Desktop/qzj_ros2_2/qzj_ros2/install/qzj_bringup/lib/python3.12/site-packages/qzj_bringup
+[1.374s] copying /home/ysl/Desktop/qzj_ros2_2/qzj_ros2/build/qzj_bringup/build/lib/qzj_bringup/__init__.py -> /home/ysl/Desktop/qzj_ros2_2/qzj_ros2/install/qzj_bringup/lib/python3.12/site-packages/qzj_bringup
+[1.374s] byte-compiling /home/ysl/Desktop/qzj_ros2_2/qzj_ros2/install/qzj_bringup/lib/python3.12/site-packages/qzj_bringup/__init__.py to __init__.cpython-312.pyc
+[1.374s] running install_data
+[1.375s] creating /home/ysl/Desktop/qzj_ros2_2/qzj_ros2/install/qzj_bringup/share/ament_index
+[1.375s] creating /home/ysl/Desktop/qzj_ros2_2/qzj_ros2/install/qzj_bringup/share/ament_index/resource_index
+[1.375s] creating /home/ysl/Desktop/qzj_ros2_2/qzj_ros2/install/qzj_bringup/share/ament_index/resource_index/packages
+[1.375s] copying resource/qzj_bringup -> /home/ysl/Desktop/qzj_ros2_2/qzj_ros2/install/qzj_bringup/share/ament_index/resource_index/packages
+[1.375s] copying package.xml -> /home/ysl/Desktop/qzj_ros2_2/qzj_ros2/install/qzj_bringup/share/qzj_bringup
+[1.375s] creating /home/ysl/Desktop/qzj_ros2_2/qzj_ros2/install/qzj_bringup/share/qzj_bringup/launch
+[1.375s] copying launch/qzj_start_all_fake.launch.py -> /home/ysl/Desktop/qzj_ros2_2/qzj_ros2/install/qzj_bringup/share/qzj_bringup/launch
+[1.375s] copying launch/qzj_start_all.launch.py -> /home/ysl/Desktop/qzj_ros2_2/qzj_ros2/install/qzj_bringup/share/qzj_bringup/launch
+[1.375s] copying launch/pos_controller.launch.py -> /home/ysl/Desktop/qzj_ros2_2/qzj_ros2/install/qzj_bringup/share/qzj_bringup/launch
+[1.375s] running install_egg_info
+[1.389s] Copying ../../build/qzj_bringup/qzj_bringup.egg-info to /home/ysl/Desktop/qzj_ros2_2/qzj_ros2/install/qzj_bringup/lib/python3.12/site-packages/qzj_bringup-0.0.0-py3.12.egg-info
+[1.390s] running install_scripts
+[1.478s] writing list of installed files to '/home/ysl/Desktop/qzj_ros2_2/qzj_ros2/build/qzj_bringup/install.log'
+[1.506s] Invoked command in '/home/ysl/Desktop/qzj_ros2_2/qzj_ros2/src/qzj_bringup' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ysl/Desktop/qzj_ros2_2/qzj_ros2/build/qzj_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ysl/Desktop/qzj_ros2_2/qzj_ros2/install/qzj_bringup/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/qzj_bringup build --build-base /home/ysl/Desktop/qzj_ros2_2/qzj_ros2/build/qzj_bringup/build install --record /home/ysl/Desktop/qzj_ros2_2/qzj_ros2/build/qzj_bringup/install.log --single-version-externally-managed install_data

@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<title>机械臂远程控制</title>
+<style>
+  body { font-family: sans-serif; background:#111; color:#eee;
+         display:flex; flex-direction:column; align-items:center;
+         min-height:100vh; margin:0; padding:24px; box-sizing:border-box; }
+  h2 { margin:8px 0 32px; }
+  .btn { width:80vw; max-width:340px; padding:22px; margin:12px 0;
+         font-size:22px; font-weight:bold; color:#fff;
+         border:none; border-radius:14px; }
+  .btn:active { opacity:.7; }
+  #btnAll  { background:#1976d2; }
+  #btnTraj { background:#2e7d32; }
+  #btnStop { background:#c62828; }
+  .btn:disabled { background:#444; color:#888; }
+  #log { width:80vw; max-width:340px; margin-top:24px; padding:12px;
+         background:#1e1e1e; border-radius:10px; font-size:14px;
+         min-height:100px; max-height:160px; overflow-y:auto;
+         white-space:pre-wrap; }
+  #launchLog { width:80vw; max-width:340px; margin-top:16px; padding:12px;
+         background:#0a0a0a; border:1px solid #333; border-radius:10px;
+         font-family: monospace; font-size:11px; line-height:1.5;
+         height:220px; overflow-y:auto; white-space:pre-wrap;
+         word-break:break-all; color:#8f8; }
+  #dot { display:inline-block; width:12px; height:12px; border-radius:50%;
+         background:#666; margin-right:6px; }
+  .section-title { width:80vw; max-width:340px; margin:16px 0 0;
+         font-size:14px; color:#aaa; display:flex;
+         justify-content:space-between; align-items:center; }
+  #btnClear { background:#444; border:none; color:#ccc; font-size:12px;
+         padding:4px 10px; border-radius:6px; }
+
+  /* 左下角配置按钮与弹出面板 */
+  #btnCfg { position:fixed; left:16px; bottom:16px; width:56px; height:56px;
+         border-radius:50%; border:none; background:#6a1b9a; color:#fff;
+         font-size:24px; font-weight:bold; z-index:100; }
+  #btnCfg:active { opacity:.7; }
+  #cfgPanel { position:fixed; left:16px; bottom:84px; width:78vw;
+         max-width:320px; background:#1e1e1e; border:1px solid #6a1b9a;
+         border-radius:12px; padding:16px; z-index:100; display:none; }
+  #cfgPanel h3 { margin:10px 0 6px; font-size:15px; color:#ce93d8; }
+  #cfgPanel h3:first-child { margin-top:0; }
+  .optRow { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:6px; }
+  .opt { padding:8px 14px; border-radius:8px; background:#333;
+         border:2px solid transparent; font-size:16px; color:#eee;
+         cursor:pointer; user-select:none; }
+  .opt.sel { background:#6a1b9a; border-color:#ce93d8; }
+  .opt .ord { font-size:11px; color:#ffe082; margin-left:4px; }
+  .autoRow { font-size:13px; color:#aaa; margin-bottom:4px; }
+  #btnSave { width:100%; margin-top:10px; padding:10px; border:none;
+         border-radius:8px; background:#6a1b9a; color:#fff;
+         font-size:16px; font-weight:bold; }
+  #cfgPreview { margin-top:8px; font-size:12px; color:#8f8;
+         font-family:monospace; white-space:pre-wrap; }
+</style>
+</head>
+<body>
+  <h2>机械臂远程控制</h2>
+  <button id="btnAll"  class="btn">start_all</button>
+  <button id="btnTraj" class="btn">start_traj</button>
+  <button id="btnStop" class="btn">stop (Ctrl+C)</button>
+  <div id="log"></div>
+
+  <div class="section-title">
+    <span><span id="dot"></span><span id="launchState">launch 状态未知</span></span>
+    <button id="btnClear">清空日志</button>
+  </div>
+  <div id="launchLog">(launch 日志将显示在这里)</div>
+
+  <!-- 左下角配置按钮与弹出面板 -->
+  <button id="btnCfg">···</button>
+  <div id="cfgPanel">
+    <h3>bean_list（按点击顺序传入）</h3>
+    <div class="optRow" id="beanOpts"></div>
+    <label class="autoRow"><input type="checkbox" id="beanAuto" checked>
+      自动识别（None）</label>
+
+    <h3>digit_list（按点击顺序传入）</h3>
+    <div class="optRow" id="digitOpts"></div>
+    <label class="autoRow"><input type="checkbox" id="digitAuto" checked>
+      自动识别（None）</label>
+
+    <button id="btnSave">保存配置</button>
+    <div id="cfgPreview"></div>
+  </div>
+
+<script>
+const logBox = document.getElementById('log');
+const launchLogBox = document.getElementById('launchLog');
+const btnAll  = document.getElementById('btnAll');
+const btnStop = document.getElementById('btnStop');
+let userScrolledUp = false;
+
+function log(s){
+  const t = new Date().toLocaleTimeString();
+  logBox.textContent = `[${t}] ${s}\n` + logBox.textContent;
+}
+
+async function post(url, body){
+  try {
+    const opt = {method:'POST'};
+    if (body) {
+      opt.headers = {'Content-Type':'application/json'};
+      opt.body = JSON.stringify(body);
+    }
+    const r = await fetch(url, opt);
+    const j = await r.json();
+    log((j.ok ? '✅ ' : '❌ ') + j.msg);
+  } catch(e) { log('❌ 网络错误: ' + e); }
+}
+
+btnAll.onclick = () => post('/api/start_camera', getCfg());
+document.getElementById('btnTraj').onclick = () => post('/api/start_traj');
+btnStop.onclick = () => post('/api/stop_camera');
+document.getElementById('btnClear').onclick = () => { launchLogBox.textContent = ''; };
+
+/* ================= 配置面板逻辑 ================= */
+const BEAN_RANGE  = [1,2,3];
+const DIGIT_RANGE = [1,2,3,4,5];
+let beanSel  = [];
+let digitSel = [];
+
+function buildOpts(containerId, range, selArr, autoId){
+  const box = document.getElementById(containerId);
+  box.innerHTML = '';
+  range.forEach(v => {
+    const d = document.createElement('div');
+    d.className = 'opt';
+    d.dataset.val = v;
+    d.textContent = v;
+    d.onclick = () => {
+      const i = selArr.indexOf(v);
+      if (i >= 0) selArr.splice(i,1); else selArr.push(v);
+      refreshOpts(box, selArr);
+    };
+    box.appendChild(d);
+  });
+  document.getElementById(autoId).onchange = () => {
+    refreshOpts(box, selArr);
+  };
+  refreshOpts(box, selArr);
+}
+
+function refreshOpts(box, selArr){
+  [...box.children].forEach(d => {
+    const v = parseInt(d.dataset.val);
+    const i = selArr.indexOf(v);
+    d.classList.toggle('sel', i >= 0);
+    d.innerHTML = v + (i >= 0 ? `<span class="ord">${i+1}</span>` : '');
+  });
+}
+
+buildOpts('beanOpts',  BEAN_RANGE,  beanSel,  'beanAuto');
+buildOpts('digitOpts', DIGIT_RANGE, digitSel, 'digitAuto');
+
+function getCfg(){
+  const beanAuto  = document.getElementById('beanAuto').checked;
+  const digitAuto = document.getElementById('digitAuto').checked;
+  return {
+    bean_list:  (beanAuto  || beanSel.length  === 0) ? "None" : beanSel.join(' '),
+    digit_list: (digitAuto || digitSel.length === 0) ? "None" : digitSel.join(' ')
+  };
+}
+
+const cfgPanel = document.getElementById('cfgPanel');
+document.getElementById('btnCfg').onclick = () => {
+  cfgPanel.style.display = cfgPanel.style.display === 'block' ? 'none' : 'block';
+};
+document.getElementById('btnSave').onclick = () => {
+  const c = getCfg();
+  document.getElementById('cfgPreview').textContent =
+    `bean_list:  [${c.bean_list}]\ndigit_list: [${c.digit_list}]`;
+  log(`⚙️ 配置已保存 bean=[${c.bean_list}] digit=[${c.digit_list}]`);
+  cfgPanel.style.display = 'none';
+};
+/* ================================================= */
+
+launchLogBox.addEventListener('scroll', () => {
+  const nearBottom = launchLogBox.scrollHeight - launchLogBox.scrollTop
+                     - launchLogBox.clientHeight < 30;
+  userScrolledUp = !nearBottom;
+});
+
+setInterval(async () => {
+  try {
+    const j = await (await fetch('/api/status')).json();
+    document.getElementById('dot').style.background = j.camera_running ? '#4caf50' : '#666';
+    document.getElementById('launchState').textContent =
+      j.camera_running ? 'launch 运行中' : 'launch 未运行';
+    btnAll.disabled  = j.camera_running;
+    btnStop.disabled = !j.camera_running;
+
+    const lj = await (await fetch('/api/launch_log')).json();
+    if (lj.log !== undefined) {
+      launchLogBox.textContent = lj.log || '(日志为空)';
+      if (!userScrolledUp) launchLogBox.scrollTop = launchLogBox.scrollHeight;
+    }
+  } catch(e) {}
+}, 2000);
+</script>
+</body>
+</html>

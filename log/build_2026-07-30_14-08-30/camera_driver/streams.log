@@ -1,0 +1,26 @@
+[0.987s] Invoking command in '/home/ysl/Desktop/qzj_ros2_2/qzj_ros2/src/camera_driver': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ysl/Desktop/qzj_ros2_2/qzj_ros2/build/camera_driver/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ysl/Desktop/qzj_ros2_2/qzj_ros2/install/camera_driver/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/camera_driver build --build-base /home/ysl/Desktop/qzj_ros2_2/qzj_ros2/build/camera_driver/build install --record /home/ysl/Desktop/qzj_ros2_2/qzj_ros2/build/camera_driver/install.log --single-version-externally-managed install_data
+[1.161s] running egg_info
+[1.174s] writing ../../build/camera_driver/camera_driver.egg-info/PKG-INFO
+[1.174s] writing dependency_links to ../../build/camera_driver/camera_driver.egg-info/dependency_links.txt
+[1.174s] writing entry points to ../../build/camera_driver/camera_driver.egg-info/entry_points.txt
+[1.174s] writing requirements to ../../build/camera_driver/camera_driver.egg-info/requires.txt
+[1.174s] writing top-level names to ../../build/camera_driver/camera_driver.egg-info/top_level.txt
+[1.199s] reading manifest file '../../build/camera_driver/camera_driver.egg-info/SOURCES.txt'
+[1.200s] writing manifest file '../../build/camera_driver/camera_driver.egg-info/SOURCES.txt'
+[1.200s] running build
+[1.200s] running build_py
+[1.200s] copying camera_driver/bean_recognizer_node_fast.py -> /home/ysl/Desktop/qzj_ros2_2/qzj_ros2/build/camera_driver/build/lib/camera_driver
+[1.200s] running install
+[1.205s] running install_lib
+[1.218s] copying /home/ysl/Desktop/qzj_ros2_2/qzj_ros2/build/camera_driver/build/lib/camera_driver/bean_recognizer_node_fast.py -> /home/ysl/Desktop/qzj_ros2_2/qzj_ros2/install/camera_driver/lib/python3.12/site-packages/camera_driver
+[1.218s] byte-compiling /home/ysl/Desktop/qzj_ros2_2/qzj_ros2/install/camera_driver/lib/python3.12/site-packages/camera_driver/bean_recognizer_node_fast.py to bean_recognizer_node_fast.cpython-312.pyc
+[1.223s] running install_data
+[1.223s] running install_egg_info
+[1.237s] removing '/home/ysl/Desktop/qzj_ros2_2/qzj_ros2/install/camera_driver/lib/python3.12/site-packages/camera_driver-0.0.0-py3.12.egg-info' (and everything under it)
+[1.237s] Copying ../../build/camera_driver/camera_driver.egg-info to /home/ysl/Desktop/qzj_ros2_2/qzj_ros2/install/camera_driver/lib/python3.12/site-packages/camera_driver-0.0.0-py3.12.egg-info
+[1.237s] running install_scripts
+[1.322s] Installing bean_recognizer_node script to /home/ysl/Desktop/qzj_ros2_2/qzj_ros2/install/camera_driver/lib/camera_driver
+[1.323s] Installing bean_recognizer_node_fast script to /home/ysl/Desktop/qzj_ros2_2/qzj_ros2/install/camera_driver/lib/camera_driver
+[1.323s] Installing digit_recognizer_node script to /home/ysl/Desktop/qzj_ros2_2/qzj_ros2/install/camera_driver/lib/camera_driver
+[1.323s] writing list of installed files to '/home/ysl/Desktop/qzj_ros2_2/qzj_ros2/build/camera_driver/install.log'
+[1.344s] Invoked command in '/home/ysl/Desktop/qzj_ros2_2/qzj_ros2/src/camera_driver' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ysl/Desktop/qzj_ros2_2/qzj_ros2/build/camera_driver/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ysl/Desktop/qzj_ros2_2/qzj_ros2/install/camera_driver/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/camera_driver build --build-base /home/ysl/Desktop/qzj_ros2_2/qzj_ros2/build/camera_driver/build install --record /home/ysl/Desktop/qzj_ros2_2/qzj_ros2/build/camera_driver/install.log --single-version-externally-managed install_data

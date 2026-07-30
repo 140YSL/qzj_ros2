@@ -1,0 +1,15 @@
+package.xml
+setup.cfg
+setup.py
+../../build/remote_controller/remote_controller.egg-info/PKG-INFO
+../../build/remote_controller/remote_controller.egg-info/SOURCES.txt
+../../build/remote_controller/remote_controller.egg-info/dependency_links.txt
+../../build/remote_controller/remote_controller.egg-info/requires.txt
+../../build/remote_controller/remote_controller.egg-info/top_level.txt
+../../build/remote_controller/remote_controller.egg-info/zip-safe
+remote_controller/__init__.py
+remote_controller/remote_fastapi.py
+resource/remote_controller
+test/test_copyright.py
+test/test_flake8.py
+test/test_pep257.py

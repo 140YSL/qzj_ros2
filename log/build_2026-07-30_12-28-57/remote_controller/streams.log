@@ -1,0 +1,19 @@
+[1.035s] Invoking command in '/home/ysl/Desktop/qzj_ros2_2/qzj_ros2/src/remote_controller': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ysl/Desktop/qzj_ros2_2/qzj_ros2/build/remote_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ysl/Desktop/qzj_ros2_2/qzj_ros2/install/remote_controller/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(tess_ocr) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/remote_controller build --build-base /home/ysl/Desktop/qzj_ros2_2/qzj_ros2/build/remote_controller/build install --record /home/ysl/Desktop/qzj_ros2_2/qzj_ros2/build/remote_controller/install.log --single-version-externally-managed install_data
+[1.207s] running egg_info
+[1.219s] writing ../../build/remote_controller/remote_controller.egg-info/PKG-INFO
+[1.220s] writing dependency_links to ../../build/remote_controller/remote_controller.egg-info/dependency_links.txt
+[1.220s] writing requirements to ../../build/remote_controller/remote_controller.egg-info/requires.txt
+[1.220s] writing top-level names to ../../build/remote_controller/remote_controller.egg-info/top_level.txt
+[1.244s] reading manifest file '../../build/remote_controller/remote_controller.egg-info/SOURCES.txt'
+[1.245s] writing manifest file '../../build/remote_controller/remote_controller.egg-info/SOURCES.txt'
+[1.245s] running build
+[1.245s] running build_py
+[1.245s] running install
+[1.249s] running install_lib
+[1.262s] running install_data
+[1.262s] running install_egg_info
+[1.275s] removing '/home/ysl/Desktop/qzj_ros2_2/qzj_ros2/install/remote_controller/lib/python3.12/site-packages/remote_controller-0.0.0-py3.12.egg-info' (and everything under it)
+[1.275s] Copying ../../build/remote_controller/remote_controller.egg-info to /home/ysl/Desktop/qzj_ros2_2/qzj_ros2/install/remote_controller/lib/python3.12/site-packages/remote_controller-0.0.0-py3.12.egg-info
+[1.276s] running install_scripts
+[1.357s] writing list of installed files to '/home/ysl/Desktop/qzj_ros2_2/qzj_ros2/build/remote_controller/install.log'
+[1.378s] Invoked command in '/home/ysl/Desktop/qzj_ros2_2/qzj_ros2/src/remote_controller' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ysl/Desktop/qzj_ros2_2/qzj_ros2/build/remote_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ysl/Desktop/qzj_ros2_2/qzj_ros2/install/remote_controller/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(tess_ocr) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/remote_controller build --build-base /home/ysl/Desktop/qzj_ros2_2/qzj_ros2/build/remote_controller/build install --record /home/ysl/Desktop/qzj_ros2_2/qzj_ros2/build/remote_controller/install.log --single-version-externally-managed install_data

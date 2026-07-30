@@ -1,0 +1,9 @@
+/home/ysl/Desktop/qzj_ros2_2/qzj_ros2/build/qzj_description/CMakeFiles/uninstall.dir
+/home/ysl/Desktop/qzj_ros2_2/qzj_ros2/build/qzj_description/CMakeFiles/qzj_description_uninstall.dir
+/home/ysl/Desktop/qzj_ros2_2/qzj_ros2/build/qzj_description/CMakeFiles/test.dir
+/home/ysl/Desktop/qzj_ros2_2/qzj_ros2/build/qzj_description/CMakeFiles/edit_cache.dir
+/home/ysl/Desktop/qzj_ros2_2/qzj_ros2/build/qzj_description/CMakeFiles/rebuild_cache.dir
+/home/ysl/Desktop/qzj_ros2_2/qzj_ros2/build/qzj_description/CMakeFiles/list_install_components.dir
+/home/ysl/Desktop/qzj_ros2_2/qzj_ros2/build/qzj_description/CMakeFiles/install.dir
+/home/ysl/Desktop/qzj_ros2_2/qzj_ros2/build/qzj_description/CMakeFiles/install/local.dir
+/home/ysl/Desktop/qzj_ros2_2/qzj_ros2/build/qzj_description/CMakeFiles/install/strip.dir

@@ -1,0 +1,35 @@
+[1.119s] Invoking command in '/home/ysl/Desktop/qzj_ros2_2/qzj_ros2/src/remote_controller': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ysl/Desktop/qzj_ros2_2/qzj_ros2/build/remote_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ysl/Desktop/qzj_ros2_2/qzj_ros2/install/remote_controller/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/remote_controller build --build-base /home/ysl/Desktop/qzj_ros2_2/qzj_ros2/build/remote_controller/build install --record /home/ysl/Desktop/qzj_ros2_2/qzj_ros2/build/remote_controller/install.log --single-version-externally-managed install_data
+[1.306s] running egg_info
+[1.306s] creating ../../build/remote_controller/remote_controller.egg-info
+[1.319s] writing ../../build/remote_controller/remote_controller.egg-info/PKG-INFO
+[1.319s] writing dependency_links to ../../build/remote_controller/remote_controller.egg-info/dependency_links.txt
+[1.319s] writing requirements to ../../build/remote_controller/remote_controller.egg-info/requires.txt
+[1.319s] writing top-level names to ../../build/remote_controller/remote_controller.egg-info/top_level.txt
+[1.320s] writing manifest file '../../build/remote_controller/remote_controller.egg-info/SOURCES.txt'
+[1.346s] reading manifest file '../../build/remote_controller/remote_controller.egg-info/SOURCES.txt'
+[1.346s] writing manifest file '../../build/remote_controller/remote_controller.egg-info/SOURCES.txt'
+[1.346s] running build
+[1.346s] running build_py
+[1.347s] creating /home/ysl/Desktop/qzj_ros2_2/qzj_ros2/build/remote_controller/build
+[1.347s] creating /home/ysl/Desktop/qzj_ros2_2/qzj_ros2/build/remote_controller/build/lib
+[1.347s] creating /home/ysl/Desktop/qzj_ros2_2/qzj_ros2/build/remote_controller/build/lib/remote_controller
+[1.347s] copying remote_controller/remote_fastapi.py -> /home/ysl/Desktop/qzj_ros2_2/qzj_ros2/build/remote_controller/build/lib/remote_controller
+[1.347s] copying remote_controller/__init__.py -> /home/ysl/Desktop/qzj_ros2_2/qzj_ros2/build/remote_controller/build/lib/remote_controller
+[1.347s] running install
+[1.351s] running install_lib
+[1.365s] creating /home/ysl/Desktop/qzj_ros2_2/qzj_ros2/install/remote_controller/lib/python3.12/site-packages/remote_controller
+[1.365s] copying /home/ysl/Desktop/qzj_ros2_2/qzj_ros2/build/remote_controller/build/lib/remote_controller/remote_fastapi.py -> /home/ysl/Desktop/qzj_ros2_2/qzj_ros2/install/remote_controller/lib/python3.12/site-packages/remote_controller
+[1.365s] copying /home/ysl/Desktop/qzj_ros2_2/qzj_ros2/build/remote_controller/build/lib/remote_controller/__init__.py -> /home/ysl/Desktop/qzj_ros2_2/qzj_ros2/install/remote_controller/lib/python3.12/site-packages/remote_controller
+[1.365s] byte-compiling /home/ysl/Desktop/qzj_ros2_2/qzj_ros2/install/remote_controller/lib/python3.12/site-packages/remote_controller/remote_fastapi.py to remote_fastapi.cpython-312.pyc
+[1.367s] byte-compiling /home/ysl/Desktop/qzj_ros2_2/qzj_ros2/install/remote_controller/lib/python3.12/site-packages/remote_controller/__init__.py to __init__.cpython-312.pyc
+[1.367s] running install_data
+[1.367s] creating /home/ysl/Desktop/qzj_ros2_2/qzj_ros2/install/remote_controller/share/ament_index
+[1.367s] creating /home/ysl/Desktop/qzj_ros2_2/qzj_ros2/install/remote_controller/share/ament_index/resource_index
+[1.367s] creating /home/ysl/Desktop/qzj_ros2_2/qzj_ros2/install/remote_controller/share/ament_index/resource_index/packages
+[1.367s] copying resource/remote_controller -> /home/ysl/Desktop/qzj_ros2_2/qzj_ros2/install/remote_controller/share/ament_index/resource_index/packages
+[1.367s] copying package.xml -> /home/ysl/Desktop/qzj_ros2_2/qzj_ros2/install/remote_controller/share/remote_controller
+[1.367s] running install_egg_info
+[1.381s] Copying ../../build/remote_controller/remote_controller.egg-info to /home/ysl/Desktop/qzj_ros2_2/qzj_ros2/install/remote_controller/lib/python3.12/site-packages/remote_controller-0.0.0-py3.12.egg-info
+[1.382s] running install_scripts
+[1.472s] writing list of installed files to '/home/ysl/Desktop/qzj_ros2_2/qzj_ros2/build/remote_controller/install.log'
+[1.494s] Invoked command in '/home/ysl/Desktop/qzj_ros2_2/qzj_ros2/src/remote_controller' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ysl/Desktop/qzj_ros2_2/qzj_ros2/build/remote_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ysl/Desktop/qzj_ros2_2/qzj_ros2/install/remote_controller/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/remote_controller build --build-base /home/ysl/Desktop/qzj_ros2_2/qzj_ros2/build/remote_controller/build install --record /home/ysl/Desktop/qzj_ros2_2/qzj_ros2/build/remote_controller/install.log --single-version-externally-managed install_data

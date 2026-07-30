@@ -1,0 +1,175 @@
+{
+  "recognized_at": "2026-07-29T22:58:22",
+  "source_topic": "/camera_front/image_raw",
+  "bean_ids": [
+    2,
+    1,
+    3
+  ],
+  "bean_names": [
+    "MungBean",
+    "SoyBean",
+    "WhiteBean"
+  ],
+  "details": {
+    "rois_sorted": [
+      [
+        [
+          219,
+          241
+        ],
+        [
+          355,
+          241
+        ],
+        [
+          355,
+          327
+        ],
+        [
+          219,
+          327
+        ]
+      ],
+      [
+        [
+          451,
+          244
+        ],
+        [
+          608,
+          244
+        ],
+        [
+          608,
+          348
+        ],
+        [
+          451,
+          348
+        ]
+      ],
+      [
+        [
+          695,
+          222
+        ],
+        [
+          847,
+          222
+        ],
+        [
+          847,
+          312
+        ],
+        [
+          695,
+          312
+        ]
+      ]
+    ],
+    "left": {
+      "roi": [
+        [
+          219,
+          241
+        ],
+        [
+          355,
+          241
+        ],
+        [
+          355,
+          327
+        ],
+        [
+          219,
+          327
+        ]
+      ],
+      "primary": "MungBean",
+      "primary_prob": 1.2756497948016414,
+      "secondary": "WhiteBean",
+      "secondary_prob": 0.42564002345124097,
+      "probs": {
+        "MungBean": 1.2756497948016414,
+        "SoyBean": 0.0,
+        "WhiteBean": 0.42564002345124097
+      },
+      "ratios": {
+        "MungBean": 0.2551299589603283,
+        "SoyBean": 0.0,
+        "WhiteBean": 0.7448700410396717
+      },
+      "final": "MungBean"
+    },
+    "right": {
+      "roi": [
+        [
+          695,
+          222
+        ],
+        [
+          847,
+          222
+        ],
+        [
+          847,
+          312
+        ],
+        [
+          695,
+          312
+        ]
+      ],
+      "primary": "MungBean",
+      "primary_prob": 0.5760233918128654,
+      "secondary": "WhiteBean",
+      "secondary_prob": 0.4552213868003342,
+      "probs": {
+        "MungBean": 0.5760233918128654,
+        "SoyBean": 0.4407894736842105,
+        "WhiteBean": 0.4552213868003342
+      },
+      "ratios": {
+        "MungBean": 0.1152046783625731,
+        "SoyBean": 0.0881578947368421,
+        "WhiteBean": 0.7966374269005848
+      },
+      "final": "WhiteBean"
+    },
+    "middle": {
+      "roi": [
+        [
+          451,
+          244
+        ],
+        [
+          608,
+          244
+        ],
+        [
+          608,
+          348
+        ],
+        [
+          451,
+          348
+        ]
+      ],
+      "final": "SoyBean",
+      "status": "inferred"
+    },
+    "conflict_info": "冲突: 同=MungBean, 左胜(1.28>0.58), 右改WhiteBean(0.46)",
+    "result_names": [
+      "MungBean",
+      "SoyBean",
+      "WhiteBean"
+    ],
+    "result_ids": [
+      2,
+      1,
+      3
+    ]
+  }
+}
