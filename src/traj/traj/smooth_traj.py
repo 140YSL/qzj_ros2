@@ -647,7 +647,7 @@ class TrajectoryPublisher(Node):
             servo = list(s.servo_bits) + [0] * (5 - len(s.servo_bits))
             rows.append([
                 s.x_mm, s.y_mm, -s.z_mm,
-                s.vx_mm_s, s.vy_mm_s, s.vz_mm_s,
+                s.vx_mm_s, s.vy_mm_s, -s.vz_mm_s,
                 float(servo[0]), float(servo[1]), float(servo[2]),
                 float(servo[3]), float(servo[4]),
                 dt,
