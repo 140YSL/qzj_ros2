@@ -98,9 +98,10 @@ class ServoController(Node):
         self.declare_parameter('feedback_max_bytes', 64)
         self.declare_parameter('clear_input_before_send', False)
         # 指令调度相关参数
-        self.declare_parameter('launch_pkg', 'qzj_bringup')
+        # self.declare_parameter('launch_pkg', 'qzj_bringup')
         # self.declare_parameter('launch_file', 'qzj_start_all.launch.py')
-        self.declare_parameter('launch_file', 'qzj_start_all_fake.launch.py')
+        self.declare_parameter('launch_pkg', 'qzj_description')
+        self.declare_parameter('launch_file', 'display_fake_hardware.launch.py')
         self.declare_parameter('launch_extra', '')
         self.declare_parameter('service_name', '/start_traj')
         self.declare_parameter('service_type', 'std_srvs/srv/Trigger')

@@ -21,12 +21,12 @@ def generate_launch_description():
             name='zmotor_controller',
             output='log',
         ),
-        Node(
-            package='motor_driver',
-            executable='servo_controller',
-            name='servo_controller',
-            output='log',
-        ),
+        # Node(
+        #     package='motor_driver',
+        #     executable='servo_controller',
+        #     name='servo_controller',
+        #     output='log',
+        # ),
         Node(
             package='motor_driver',
             executable='traj_controller',
