@@ -19,6 +19,7 @@ from traj.smooth_planner import (
     DeviceType,
     change_robot02tool,
     ctrl_tool_world,
+    field0_p_robot0,
     world_to_robot0,
 )
 from traj.smooth_traj import TrajectoryPublisher, box_h, height_p, pick_p, release_p, safe_h
@@ -43,18 +44,56 @@ class FixedTrajSmoothPublisher(TrajectoryPublisher):
     LEFT_SLOT = 0
     MIDDLE_SLOTS = (1, 2, 3)
     RIGHT_SLOT = 4
+    RELEASE_MOUTH_Y_OFFSETS = {
+        DeviceType.RELEASE1: -25.0,
+        DeviceType.RELEASE2: 25.0,
+    }
+    RELEASE_MOUTH_X_CORRECTIONS = {
+        # Existing release1 X calibration produces 1603.28 mm at a middle
+        # box. This correction represents the mouth calibration, not a box
+        # position change.
+        DeviceType.RELEASE1: -3.28,
+        DeviceType.RELEASE2: 0.0,
+    }
 
     @staticmethod
     def _tool_for_cargo(cargo: int) -> DeviceType:
-        return (DeviceType.RELEASE1, DeviceType.RELEASE2, DeviceType.GRIPPER)[cargo]
+        return (DeviceType.RELEASE1, DeviceType.RELEASE2, DeviceType.RELEASE2)[cargo]
 
-    @staticmethod
-    def _target_point(slot: int):
-        return tuple(release_p[slot] + safe_h)
+    def _tool_for_release(self, cargo, slot, order) -> DeviceType:
+        if cargo != 2 or slot not in self.MIDDLE_SLOTS:
+            return self._tool_for_cargo(cargo)
+
+        # For a middle r3, open the gripper over the chute that was released
+        # first: r1 first -> release1 chute, r2 first -> release2 chute.
+        first_stored_cargo = next(item for item in order if item in (0, 1))
+        return (
+            DeviceType.RELEASE1
+            if first_stored_cargo == 0
+            else DeviceType.RELEASE2
+        )
+
+    @classmethod
+    def _target_point(cls, slot: int, tool: DeviceType):
+        point = np.asarray(release_p[slot] + safe_h, dtype=float).copy()
+        # release_p Y is already expressed in the release-axis coordinate.
+        # Cancel the generic world-to-robot Y translation, then account for
+        # the physical mouth offset so a +/-875 mm box is reached at an axis
+        # position of +/-850 mm without changing release_p or joint limits.
+        point[0] += cls.RELEASE_MOUTH_X_CORRECTIONS.get(tool, 0.0)
+        point[1] += field0_p_robot0[1]
+        if slot == cls.LEFT_SLOT:
+            mouth_y_offset = -25.0
+        elif slot == cls.RIGHT_SLOT:
+            mouth_y_offset = 25.0
+        else:
+            mouth_y_offset = cls.RELEASE_MOUTH_Y_OFFSETS.get(tool, 0.0)
+        point[1] -= mouth_y_offset
+        return tuple(point)
 
     @staticmethod
     def _classify_towards(source_slot: int, target_slot: int) -> int:
-        """Classify 1 points toward increasing slot index, 0 toward decreasing."""
+        """Classify 1 points right (toward increasing slot index)."""
         return 1 if target_slot > source_slot else 0
 
     def _nearest_from_bypass(self, cargos, target_slots):
@@ -173,7 +212,7 @@ class FixedTrajSmoothPublisher(TrajectoryPublisher):
         ]
 
     @staticmethod
-    def _released_state(state, cargo):
+    def _released_state(state, cargo, outlet_tool=None):
         target = np.asarray(state, dtype=int).copy()
         if cargo == 0:
             target[3], target[4] = 1, 0
@@ -181,6 +220,10 @@ class FixedTrajSmoothPublisher(TrajectoryPublisher):
             target[3], target[4] = 0, 1
         else:
             target[0] = 4
+            if outlet_tool == DeviceType.RELEASE1:
+                target[3], target[4] = 1, 0
+            elif outlet_tool == DeviceType.RELEASE2:
+                target[3], target[4] = 0, 1
         return target
 
     def bypass_fiexed_release_all(self, bean_list, digit_list):
@@ -198,8 +241,8 @@ class FixedTrajSmoothPublisher(TrajectoryPublisher):
 
         for step, cargo in enumerate(order):
             slot = target_slots[cargo]
-            goal_point = self._target_point(slot)
-            goal_tool = self._tool_for_cargo(cargo)
+            goal_tool = self._tool_for_release(cargo, slot, order)
+            goal_point = self._target_point(slot, goal_tool)
             waypoints = []
             waypoint_tools = []
 
@@ -232,8 +275,8 @@ class FixedTrajSmoothPublisher(TrajectoryPublisher):
                 event_state[2] = 1
                 motion = self._set_state_after_world_point(
                     motion,
-                    self._target_point(self.MIDDLE_SLOTS[-1]),
-                    DeviceType.GRIPPER,
+                    self._target_point(self.MIDDLE_SLOTS[-1], goal_tool),
+                    goal_tool,
                     event_state,
                 )
                 state = event_state
@@ -243,7 +286,7 @@ class FixedTrajSmoothPublisher(TrajectoryPublisher):
             trajectory.extend(motion)
             current_point, current_tool = goal_point, goal_tool
 
-            released = self._released_state(state, cargo)
+            released = self._released_state(state, cargo, goal_tool)
 
             # Cases 1/2: while releasing the middle r1/r2 cargo, prepare guide
             # and classify for r3 so gripper opening at r3 needs no guide wait.
@@ -266,7 +309,7 @@ class FixedTrajSmoothPublisher(TrajectoryPublisher):
                     )
                 )
                 state = guide_ready
-                released = self._released_state(state, cargo)
+                released = self._released_state(state, cargo, goal_tool)
 
             trajectory.extend(
                 self._stationary_transition(
