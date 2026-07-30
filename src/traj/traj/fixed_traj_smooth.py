@@ -46,6 +46,8 @@ class FixedTrajSmoothPublisher(TrajectoryPublisher):
     RIGHT_SLOT = 0
     MIDDLE_SLOTS = (1, 2, 3)
     LEFT_SLOT = 4
+    CLASSIFY_TOWARDS_LOWER_SLOT = 1
+    CLASSIFY_TOWARDS_HIGHER_SLOT = 0
     EARLY_GUIDE_TO_GRIPPER_DELAY_S = 2.0
     RELEASE_MOUTH_Y_OFFSETS = {
         DeviceType.RELEASE1: -25.0,
@@ -96,10 +98,12 @@ class FixedTrajSmoothPublisher(TrajectoryPublisher):
         point[1] -= mouth_y_offset
         return tuple(point)
 
-    @staticmethod
-    def _classify_towards(source_slot: int, target_slot: int) -> int:
+    @classmethod
+    def _classify_towards(cls, source_slot: int, target_slot: int) -> int:
         """Return the classify state for motion toward the target slot."""
-        return 0 if target_slot > source_slot else 1
+        if target_slot > source_slot:
+            return cls.CLASSIFY_TOWARDS_HIGHER_SLOT
+        return cls.CLASSIFY_TOWARDS_LOWER_SLOT
 
     def _nearest_from_bypass(self, cargos, target_slots):
         bypass_exit = self.obstacle_waypoints[-1] + safe_h
@@ -265,7 +269,7 @@ class FixedTrajSmoothPublisher(TrajectoryPublisher):
             # Case 3: close guide and send classify toward the left while the
             # mechanism leaves r3; motion starts immediately without a dwell.
             if case_name == "outer_pair" and step == 2:
-                moving_state[1] = 1
+                moving_state[1] = self.CLASSIFY_TOWARDS_LOWER_SLOT
                 moving_state[2] = 0
 
             motion = self._motion_with_state(
@@ -283,7 +287,7 @@ class FixedTrajSmoothPublisher(TrajectoryPublisher):
             # trajectory remains one motion.
             if case_name == "outer_pair" and cargo == 2:
                 event_state = moving_state.copy()
-                event_state[1] = 0
+                event_state[1] = self.CLASSIFY_TOWARDS_HIGHER_SLOT
                 event_state[2] = 1
                 motion = self._set_state_after_world_point(
                     motion,

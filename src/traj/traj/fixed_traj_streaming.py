@@ -27,8 +27,20 @@ class FixedTrajStreamingPublisher(FixedTrajSmoothPublisher):
     from XYZ feedback after the segment's planned duration has elapsed.
     """
 
+    # Keep streaming's classify direction aligned with fixed_traj_smooth.
+    CLASSIFY_TOWARDS_LOWER_SLOT = 1
+    CLASSIFY_TOWARDS_HIGHER_SLOT = 0
+
     def __init__(self) -> None:
         super().__init__(bean_list_arg=None, digit_list_arg=None)
+        self.destroy_subscription(self.bean_sub)
+        self.destroy_subscription(self.digit_sub)
+        self.bean_sub = self.create_subscription(
+            Int32MultiArray, "bean_list", self.bean_callback, 10
+        )
+        self.digit_sub = self.create_subscription(
+            Int32MultiArray, "digit_list", self.digit_callback, 10
+        )
         self.running = False
         self.phase = 0
         self.bean_snapshot = None
